@@ -1,0 +1,10 @@
+[{
+  "modid":       "NargboxFixes",
+  "name":        "NargboxFixes",
+  "description": "Fixes 9 client-side bugs in the Nargbox 1.4.7 modpack and enables BetaCraft proxy for correct skin display.",
+  "version":     "1.0.0",
+  "mcversion":   "1.4.7",
+  "url":         "https://github.com/Vlkodlak148/NargboxFixes",
+  "authors":     ["Vlkodlak148"],
+  "credits":     ""
+}]
