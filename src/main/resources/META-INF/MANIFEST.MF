@@ -1,0 +1,4 @@
+Manifest-Version: 1.0
+FMLCorePlugin: dev.vlkodlak.nargboxfixes.asm.CorePlugin
+FMLCorePluginContainsFMLMod: true
+
